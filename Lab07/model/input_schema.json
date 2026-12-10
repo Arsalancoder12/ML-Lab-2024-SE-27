@@ -1,0 +1,50 @@
+{
+  "fields": {
+    "model": {
+      "type": "string",
+      "choices": [
+        "Alto",
+        "City IVTEC",
+        "Civic",
+        "Corolla GLI",
+        "Cultus VXR",
+        "Mehran VXR"
+      ]
+    },
+    "year": {
+      "type": "integer",
+      "min": 2005,
+      "max": 2018
+    },
+    "km": {
+      "type": "number",
+      "min": 1000,
+      "max": 300000,
+      "unit": "km"
+    },
+    "fuel": {
+      "type": "string",
+      "choices": [
+        "Petrol",
+        "CNG"
+      ]
+    }
+  },
+  "reference_year": 2020,
+  "ads_per_model": {
+    "Cultus VXR": 1104,
+    "Alto": 961,
+    "Corolla GLI": 726,
+    "Mehran VXR": 420,
+    "Civic": 313,
+    "City IVTEC": 277
+  },
+  "median_price_lakh": {
+    "Alto": 5.35,
+    "City IVTEC": 13.9,
+    "Civic": 14.5,
+    "Corolla GLI": 16.0,
+    "Cultus VXR": 6.6,
+    "Mehran VXR": 4.55
+  }
+}

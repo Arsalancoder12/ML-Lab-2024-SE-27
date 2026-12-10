@@ -1,0 +1,20 @@
+{
+  "name": "Used car price estimator (Lab 06 multiple linear regression)",
+  "saved_on": "2026-12-10",
+  "source_data": "pakistan_used_cars_clean.csv (OLX Pakistan used-car ads)",
+  "training": "train.py: filter as in Lab 06 Task 4, 80/20 split random_state=42, OneHotEncoder(drop='first') on Model + LinearRegression",
+  "features": [
+    "Model (one-hot, baseline Alto)",
+    "Age = 2020 - Year",
+    "KM_k = km / 1000",
+    "CNG (0/1)"
+  ],
+  "target": "Price_lakh (1 lakh = 100,000 PKR)",
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}

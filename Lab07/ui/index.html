@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Used Car Price Estimator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Lab 07 · CS-3105 Machine Learning</p>
+    <h1>What is my used car worth?</h1>
+    <p class="sub">Enter a few details and the saved Lab 6 regression model estimates the price from OLX Pakistan ads.</p>
+
+    <form id="form" novalidate>
+      <label for="model">Car model
+        <select id="model" required><option value="">Loading…</option></select>
+      </label>
+      <div class="row">
+        <label for="year">Model year
+          <input id="year" type="number" inputmode="numeric" step="1" required>
+          <small id="yearHint"></small>
+        </label>
+        <label for="fuel">Fuel
+          <select id="fuel" required></select>
+        </label>
+      </div>
+      <label for="km">Mileage (km)
+        <input id="km" type="number" inputmode="numeric" min="0" step="1000" placeholder="e.g. 60000" required>
+        <small id="kmHint"></small>
+      </label>
+      <button id="go" type="submit">Estimate price</button>
+    </form>
+
+    <div id="error" class="error" role="alert" hidden></div>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <p class="label">Estimated price</p>
+      <p id="price" class="price"></p>
+      <p id="range" class="range"></p>
+      <ul id="warnings" class="warnings"></ul>
+    </section>
+
+    <p id="foot" class="foot"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
